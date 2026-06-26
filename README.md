@@ -107,9 +107,3 @@ Welcome to Login System
 * Use database (SQLite/MySQL)
 * Add password validation
 
----
-
-## 👨‍💻 Author
-
-Velmurugan G
-
